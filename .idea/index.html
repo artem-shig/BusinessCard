@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Визитная Карточка</title>
+    <link rel="shortcut icon" href="//i.imgur.com/wYyF9MS.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        .body {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .header{
+            position: absolute;
+            display: flex ;
+            top: 0;
+            left: 0;
+            height: 8%;
+            border-bottom: 1px solid;
+            border-bottom-color: gainsboro;
+            width: 100%;
+            align-items: center;
+            justify-content: center;
+        }
+        .main{
+            position: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            border: 1px solid gainsboro;
+        }
+        .main:hover{
+            background-color: gainsboro;
+        }
+        .img{
+            height: 180px;
+            width: 180px;
+            box-shadow: 2px 6px 6px darkgrey;"
+        }
+        .footer{
+            position: absolute;
+            display: flex;
+            width: 100%;
+            height: 15%;
+            background-color: black;
+            bottom: 0;
+            left: 0;
+            color: white;
+            justify-content: center;
+            align-items: center;
+        }
+        .fa-github {
+            margin-left: 10px;
+            color: white;
+            font-size: 225%;
+        }
+        .fa-github:active {
+            color: gray;
+        }
+        .fa-telegram {
+            margin-left: 10px;
+            color: white;
+            font-size: 225%;
+        }
+        .fa-telegram:active {
+            color: deepskyblue;
+        }
+    </style>
+
+
+</head>
+<body class= body>
+
+<header class = header>
+    <h1>Визитная карточка</h1>
+</header>
+
+<main class = main>
+
+    <article>
+        <h1>Шигов Артём Максимович</h1>
+        <h2>Студент Минского радиотехнического колледжа.</h2>
+        <img class = "img" src="//i.imgur.com/wYyF9MS.jpeg" alt="Шигов Артём">
+        <p>Обучаюсь в IT Step. Гуляю, читаю, учусь, программирую. </p>
+    </article>
+
+</main>
+
+<footer class = footer>
+    <p>Ссылки на мои соцсети:</p>
+    <a href="https://t.me/Ctilpol/" target="_blank">
+        <i class="fab fa-telegram"></i>
+    </a>
+    <a href="https://github.com/artem-shig" target="_blank">
+        <i class="fab fa-github"></i>
+    </a>
+</footer>
+
+</body>
+</html>
